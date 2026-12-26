@@ -34,7 +34,7 @@ The aircraft footprint was approximately 4 ft × 4 ft with propellers installed.
 
 | Parameter | Project specification |
 |---|---|
-| Aircraft configuration | Quadcop­ter |
+| Aircraft configuration | Quadcopter |
 | Approximate footprint | 4 ft × 4 ft, including propellers |
 | Frame materials | 3D-printed ASA, carbon-fibre rods and sheets |
 | Motor | Tarot 4008, 330 KV |
